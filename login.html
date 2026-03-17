@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login — ImpactBridge</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="login-page">
+    <!-- ═══ NAVBAR ═══════════════════════════════════════════ -->
+    <nav class="navbar" id="navbar">
+      <a href="index.html" class="navbar-logo">
+        <img src="assets/logo.png" alt="ImpactBridge Logo" />
+        <span class="wm">Impact<span>Bridge</span><sup>™</sup></span>
+      </a>
+      <ul class="navbar-nav">
+        <li><a href="#">Lomba</a></li>
+        <li><a href="#">Beasiswa</a></li>
+        <li><a href="#">Volunteer</a></li>
+        <li><a href="#">Proyek Sosial &amp; Lingkungan</a></li>
+      </ul>
+      <a href="login.html" class="btn-nav-login">Login</a>
+    </nav>
+
+    <!-- ═══ BACKGROUND (hero-bg.png + color grade) ═══════════ -->
+    <div class="login-bg"></div>
+
+    <!-- ═══ LOGIN CARD ════════════════════════════════════════ -->
+    <main class="login-main">
+      <div class="login-card">
+        <div class="card-logo-wrap">
+          <img src="assets/logo.png" alt="ImpactBridge" />
+          <span class="card-wm"
+            >Impact<span>Bridge</span
+            ><sup style="font-size: 0.45rem; color: var(--teal)">™</sup></span
+          >
+        </div>
+
+        <p class="eyebrow">Selamat Datang Kembali</p>
+        <h1>Welcome Back</h1>
+        <p class="signup-prompt">
+          Don't have an account? <a href="#">Sign Up!</a>
+        </p>
+
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input
+            type="text"
+            id="username"
+            name="username"
+            placeholder="Masukkan username kamu"
+            autocomplete="username"
+          />
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="••••••••••"
+            autocomplete="current-password"
+          />
+        </div>
+
+        <div class="form-meta">
+          <label>
+            <input type="checkbox" id="remember" />
+            Remember me
+          </label>
+          <a href="#">Forgot your password?</a>
+        </div>
+
+        <button class="btn-submit" type="button" id="loginBtn">Login</button>
+
+        <div class="divider">or login with</div>
+
+        <div class="social-login">
+          <a href="#" class="btn-social">
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"
+                fill="#4285F4"
+              />
+              <path
+                d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"
+                fill="#34A853"
+              />
+              <path
+                d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z"
+                fill="#FBBC05"
+              />
+              <path
+                d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"
+                fill="#EA4335"
+              />
+            </svg>
+            Google
+          </a>
+          <a href="#" class="btn-social">
+            <svg
+              viewBox="0 0 24 24"
+              fill="#1877F2"
+              xmlns="http://www.w3.org/2000/svg"
+            >
+              <path
+                d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+              />
+            </svg>
+            Facebook
+          </a>
+        </div>
+      </div>
+    </main>
+
+    <!-- ═══ FOOTER ════════════════════════════════════════════ -->
+    <footer>
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-wrap">
+            <img src="assets/logo.png" alt="ImpactBridge" />
+            <span class="footer-wm"
+              >Impact<span>Bridge</span
+              ><sup style="font-size: 0.5rem">™</sup></span
+            >
+          </div>
+          <p>
+            ImpactBridge adalah platform yang menghubungkan mahasiswa dan pemuda
+            dengan berbagai peluang seperti beasiswa, lomba, volunteer, serta
+            proyek sosial dan lingkungan untuk menciptakan dampak nyata.
+          </p>
+          <div class="footer-social">
+            <a href="#" title="Instagram">IG</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <div>
+          <h5>Platform</h5>
+          <ul>
+            <li><a href="#">Beasiswa</a></li>
+            <li><a href="#">Lomba</a></li>
+            <li><a href="#">Volunteer</a></li>
+            <li><a href="#">Proyek Sosial</a></li>
+            <li><a href="#">Team Finder</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-contact">
+          <h5>Kontak</h5>
+          <p>Jl. Veteran No. 8<br />Malang, Indonesia</p>
+          <p style="margin-top: 12px">impactbridge@gmail.com</p>
+          <p>+62 812 3456 7890</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 ImpactBridge. All rights reserved.</span>
+        <span>Connect With Us!</span>
+      </div>
+    </footer>
+
+    <script>
+      // Navbar scroll effect
+      window.addEventListener("scroll", function () {
+        document
+          .getElementById("navbar")
+          .classList.toggle("scrolled", window.scrollY > 50);
+      });
+
+      // Login handler
+      var btn = document.getElementById("loginBtn");
+
+      btn.addEventListener("click", function () {
+        var u = document.getElementById("username").value.trim();
+        var p = document.getElementById("password").value.trim();
+
+        if (!u || !p) {
+          btn.style.background = "linear-gradient(135deg, #e11d48, #f43f5e)";
+          btn.style.color = "#fff";
+          btn.textContent = "⚠ Lengkapi username & password";
+          setTimeout(function () {
+            btn.style.background = "";
+            btn.style.color = "";
+            btn.textContent = "Login";
+          }, 2200);
+          return;
+        }
+
+        btn.textContent = "⏳ Masuk...";
+        btn.style.opacity = "0.8";
+        setTimeout(function () {
+          window.location.href = "index.html";
+        }, 1300);
+      });
+
+      // Enter key
+      document
+        .getElementById("password")
+        .addEventListener("keydown", function (e) {
+          if (e.key === "Enter") btn.click();
+        });
+    </script>
+  </body>
+</html>
